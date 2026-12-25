@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Vulcano : télécharger le jeu</title>
+<meta name="description" content="Un monde à explorer à plusieurs : une ville au pied du volcan, une forêt, des terres gelées. Pour Windows.">
+<link rel="icon" href="images/icone.png">
+<style>
+@font-face{font-family:Lilita;src:url(polices/LilitaOne-Regular.ttf);font-display:swap}
+@font-face{font-family:Barlow;src:url(polices/BarlowSemiCondensed-SemiBold.ttf);font-display:swap}
+:root{--sable:#d8c6a2;--creme:#f3e9d0;--encre:#2e1c17;--doux:#5e4536;--sang:#a5161b;--lave:#ff3324;--trait:#b99f74}
+*{box-sizing:border-box}
+html{color-scheme:light;background:var(--sable)}
+body{margin:0;background:var(--sable);color:var(--encre);font:19px/1.5 Barlow,"Segoe UI",sans-serif}
+main,footer{max-width:1160px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
+h1,h2{font-family:Lilita,Barlow,sans-serif;font-weight:400;margin:0;text-wrap:balance}
+.une{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;gap:clamp(16px,3vw,40px);padding:clamp(24px,5vh,56px) 0}
+h1{font-size:clamp(64px,10.5vw,136px);line-height:.92;color:var(--sang)}
+.accroche{font-size:clamp(20px,2.2vw,26px);line-height:1.35;margin:18px 0 28px;max-width:24em}
+.une img{width:100%;height:auto;display:block}
+.bouton{display:inline-block;background:var(--sang);color:#fff;text-decoration:none;font-family:Lilita,sans-serif;font-size:25px;line-height:1.1;padding:18px 30px 17px;border-radius:10px;box-shadow:0 5px 0 #5f0a10}
+.bouton:hover{background:#bf1d1f}
+.bouton:active{translate:0 3px;box-shadow:0 2px 0 #5f0a10}
+.bouton:focus-visible,summary:focus-visible{outline:3px solid var(--encre);outline-offset:4px}
+.infos{margin:18px 0 0;color:var(--doux);font-size:17px}
+.etages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:8px 0 clamp(48px,8vh,80px)}
+.etages figure{margin:0}
+.etages img{width:100%;height:auto;display:block;border-radius:8px}
+.etages figcaption{font-size:16px;color:var(--doux);margin-top:6px}
+.bloc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:12px clamp(20px,4vw,56px);padding:34px 0;border-top:2px solid var(--trait)}
+h2{font-size:32px;line-height:1.1}
+.bloc p,.bloc ol{margin:0 0 12px;max-width:38em}
+.bloc ol{padding-left:1.3em}
+.bloc li{margin-bottom:8px}
+.neuf{background:var(--creme);border-radius:10px;padding:16px 20px}
+footer{color:var(--doux);font-size:15px;padding-top:26px;padding-bottom:40px}
+footer a,.bloc a{color:inherit}
+@media (max-width:760px){.une,.bloc{grid-template-columns:minmax(0,1fr)}.une img{max-width:420px;margin:0 auto}.etages{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.bouton:active{translate:none}}
+</style>
+</head>
+<body>
+<main>
+<section class="une">
+  <div>
+    <h1>Vulcano</h1>
+    <p class="accroche">Un monde à explorer à plusieurs. Sors de la ville à pied vers la forêt des Murmures, puis les Terres gelées.</p>
+    <a class="bouton" href="Vulcano-22-installation.exe">Télécharger pour Windows</a>
+    <p class="infos"><span id="version">Dernière version</span> · <span id="poids">environ 33 Mo</span> · Windows 10 ou 11, 64 bits</p>
+  </div>
+  <img src="images/vulcan.webp" width="1000" height="921" alt="Vulcan, chien-loup noir au crâne à nu, fissuré de lave">
+</section>
+
+<section class="etages" aria-label="Quelques lieux du jeu">
+  <figure><img src="images/hub_place.webp" width="900" height="522" alt=""><figcaption>La ville, où tous les joueurs se croisent</figcaption></figure>
+  <figure><img src="images/hub_volcan.webp" width="900" height="522" alt=""><figcaption>Les terres brûlées, au pied du volcan</figcaption></figure>
+  <figure><img src="images/etage_00.webp" width="900" height="522" alt=""><figcaption>Le donjon, étage 1 : la forêt des Murmures</figcaption></figure>
+  <figure><img src="images/etage_01.webp" width="900" height="522" alt=""><figcaption>Le donjon, étage 2 : le village perdu</figcaption></figure>
+</section>
+
+<section class="bloc">
+  <h2>Installer</h2>
+  <div>
+    <ol>
+      <li>Télécharge le fichier et ouvre-le.</li>
+      <li>Windows affiche peut-être « Windows a protégé votre ordinateur », car le jeu n'a pas de certificat payant. Clique sur « Informations complémentaires », puis « Exécuter quand même ».</li>
+      <li>Clique sur « Installer ». Le volcan apparaît sur ton bureau.</li>
+      <li>Au premier lancement, crée ton compte : une adresse mail, un mot de passe, un pseudo, et l'adresse du serveur que Ginet t'a donnée.</li>
+    </ol>
+    <p>Tu avais déjà une ancienne version ? Installe par-dessus : elle est remplacée, et ton compte est gardé.</p>
+  </div>
+</section>
+
+<section class="bloc">
+  <h2>Mettre à jour</h2>
+  <div>
+    <p>Rien à faire. Au lancement, le jeu cherche les nouveautés, les télécharge et redémarre tout seul. Tu n'as plus besoin de revenir ici.</p>
+    <p class="neuf" id="neuf" hidden></p>
+  </div>
+</section>
+
+<section class="bloc">
+  <h2>Créer avec l'Atelier</h2>
+  <div>
+    <p>L'Atelier Vulcano est une application à part, pour l'équipe : étages, salles, classes, sorts, équipements et monstres, à essayer tout de suite dans le jeu.</p>
+    <p><a href="Atelier-Vulcano-22-installation.exe">Télécharger l'Atelier Vulcano</a></p>
+  </div>
+</section>
+</main>
+<footer>Icône du volcan : <a href="https://github.com/jdecked/twemoji">Twemoji</a>, licence CC-BY 4.0.</footer>
+<script>
+fetch("maj.json",{cache:"no-store"}).then(r=>r.json()).then(m=>{
+  if(!m.base)return;
+  document.getElementById("version").textContent="Version "+m.base+(m.patch?"."+m.patch:"");
+  if(m.complet&&m.complet.taille)document.getElementById("poids").textContent=Math.round(m.complet.taille/1e6)+" Mo";
+  if(m.notes){const n=document.getElementById("neuf");n.textContent="Dernière nouveauté : "+m.notes;n.hidden=false}
+}).catch(()=>{});
+</script>
+</body>
+</html>
