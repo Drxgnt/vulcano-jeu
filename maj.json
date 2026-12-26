@@ -1,24 +1,24 @@
 {
 	"jeu": "Vulcano",
-	"base": "24",
+	"base": "25",
 	"patch": 0,
 	"fichier": "",
 	"sha256": "",
 	"lien": "",
-	"notes": "Plus aucune adresse à taper : crée ton compte, le jeu se connecte tout seul au serveur de Vulcano.",
-	"signature": "wnINEEeuLmm0Sfb4G3shPFIVxvECdWr9fIzHvBM1WTtdGhPsu3boVusX6bCwzDlpHGdAt50Iokc8U1OTcK7kZYfk7hO1TG2iC1FETAIWR8i28/nCr95kp9xTY0RLDPT5E1TDZD4w5w2WsOUJt9l5g4iGhgvNSbzvnw6XEJj2t5L2jus89bcKkSQ40JaI8OJa6QfW5zM7ehDK8gVrSqBldxbae+9q9J+YgdHPMkqJaEUgkZJHzIvyN7jrq3l/v1pfE/t//uFllTI2Il601Rj4K41z8q98zJfZl28sFGGNrJWYuERQozUML29/hVMISwH114bvP37FM/BEFQSBsOSYQg==",
+	"notes": "La ville est au centre du monde, entre ses remparts : la Prairie, la forêt et les glaces autour. Panneaux, carte à découvrir, hôtel de vente, interface plus fine.",
+	"signature": "ymErZi1Y+Pzz5bkCvCzHsaOSkmjhhXTG9TUpeKwWknjYL5D/yxLJTzc1L0Wk4Gk7Y5CFTdTqe03uI5UZvTVjsEbjnMKJ1m2sUYk5fii/eH3vVGPeCGY/j6DAp531MiJMn5aakc4kCB5oNtM0tW60PNFX3dRwviCCO4dlCDw1NxskU1BHlFcFxzaetyitfyOHBBWNITDrNx8M1rS7NvyUTriSWSIoecQSfZb4QuYKiMB1CL6DsWiT/y8ZWcknTr6VyQmgRigbkskflibyDTHQeXPraC4yh33LfHZDUiVD/npv8TXj4G74tjcpCEqJgOOb7KsMg0gBhCRf/TLT4kc7ng==",
 	"complet": {
-		"base": "24",
-		"fichier": "Vulcano-24-installation.exe",
-		"sha256": "87a80bc14e200ad905e6c7044057b5c3f8c65be26f0ac5121de4f8eada492542",
-		"taille": 34165864,
-		"signature": "yOwtGO7iBi/BrXXmQ1w1AZckPF7g2h27k3gAlypOFSatW+KEiHg67ifZe5euUz2wxyX0co3r5Q5AZGKaTT2fMqHAjbXYORmUZ8U5/z3NCdhcPDpj4ruRDiuHiDtv7wVK3kMghWgDZekwj7YJj3gjjxXycTdzALbdCxRXnZXaoqERWT1xhov1yH/4ojVi5BCic9t5uac9hXL3DGgHyHtGtqDPyePlHDwQn11UGOrj9BC0lNXZ5e9Pw7/n2VTngz49IIGXC88uuOsGEMvLRp2h0WSsneeF5ZEedaKQoiv8yw97mvBRqRjltFh/9gJS8XK471BYXUS9hdLNOcJNgZiu9A=="
+		"base": "25",
+		"fichier": "Vulcano-25-installation.exe",
+		"sha256": "674f1fc79a752df56c97ac65900249c633f072d8ab03b3c5316ce8f4f6ebd99e",
+		"taille": 34196904,
+		"signature": "gYd4Niv3UTAJViAgW/HZxkFeB+edaG7eHwgI9diD3DFhhcBD3QSq3VnAbyWyRj0PX3S9H+N+SBD7bI+HSNcSYAiiSepA/49ne//twfesXE4lSa4Q8zcVaV4f+S/jI7+23TvvlRf3SIhXQfnYAw95foteC8WbNUohhXVDyOV5z13g/lPz+xc3aBdha7onYxDU88asJk3GqzhZ7dQcFXbDc1hVENiZj7j7y/O9PJcuwFUPO/1O0PSvt6ood0sUHkDqiQ1GxRW+YLaiB0+Hi9vCTs80myHEccRlSvAf+97U57qXXjyT8od53znixy79xBkRydgJQSIZWjyeAHpiAjMpOA=="
 	},
 	"atelier": {
-		"base": "24",
-		"fichier": "Atelier-Vulcano-24-installation.exe",
-		"sha256": "60863da156da5073719f730e932d454df584958be93b25fd52e59187df694688",
-		"taille": 34398158,
-		"signature": "PRBIikvUOxXJUtkDrGOrSpHksrDcViDVg5T8ktxWUr4WT7sMj+cs6ITSLwsMWkHzT2XQgtRMouizWyOIyOtzB7IJvp+EBr3m9tw/JO//49z6duklGf0inxjR4+zxypAeEWfRduw1rVOHo7as5yTDowj5qm34KCQ/322k2OgVaTVSPhlT0O7/umDMGIrpBbaUXMcVG2uM6Yq942OJ8nvIQlZ9lQifDRxChzXCWJDoT/AAXZq2mc5xRmSw/Sl2Ti7rjWa349YJO/ksTxgeQ2L8BD8MNMBePR0Al2HX7YGQEi1cGi3FfN1CqLS45EzTCTtx7FeLVe2aczFB4wMuMmzgeQ=="
+		"base": "25",
+		"fichier": "Atelier-Vulcano-25-installation.exe",
+		"sha256": "138bbcf7ea6639949f0b444d8e8627ef6c0e79e94d2d5a55025955baf88b00b6",
+		"taille": 34426893,
+		"signature": "NEy95uxCxuwSg5I6stQjXGxxdknqBwTvrD6uRE/ppxFyXa1qWPjd90tHIXwJOfkVSGas80fPV/fV9IfhWEWi/1+6AW2KPwpdLYbqWlfSAtYzWXBbVzGAHFvoVnHHc7WDM8cwB6XSM8+eAfCj+HcvNJooI7AJESHqM3xzOV0B3Ay2QFhtHwJxQc4Scpsdnkm6K3Cv+5MubMUEhapg9yCfN0fHcnZAkWtceiGQjirkGdKVkX1525L0GZqm0fUdNsjQh5xX65+l8MeBRNqVKXvQ9i3BtHiyCjeI8tcaGKP3KNTPD1wug775wOuoPqYCGD4foc41Lheo3hQg1yepe4VPmw=="
 	}
 }
